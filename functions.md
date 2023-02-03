@@ -5,7 +5,7 @@ TEAM_SPECTATOR = createTeam({
     description = "You are dead!",
     color = {1,1,1},
     default = true
-})``
+})```
 
 
 # SetDefaultTeam(id)
