@@ -4,12 +4,12 @@ Whenever you see "id" short for teamid, that means it takes a number that is the
 
 # createTeam(table)
 Example:
-TEAM_SPECTATOR = createTeam({
+`TEAM_SPECTATOR = createTeam({
     name = "Spectator",
     description = "You are dead!",
     color = {1,1,1},
     default = true
-})
+})`
 
 
 # SetDefaultTeam(id)
