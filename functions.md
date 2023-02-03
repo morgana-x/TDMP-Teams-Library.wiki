@@ -1,11 +1,12 @@
 # createTeam(table)
-Example:
-`TEAM_SPECTATOR = createTeam({`
-    `name = "Spectator",`
-    `description = "You are dead!",`
-    `color = {1,1,1},`
-    `default = true`
-`})`
+`Example:
+TEAM_SPECTATOR = createTeam({
+    name = "Spectator",
+    description = "You are dead!",
+    color = {1,1,1},
+    default = true
+})`
+
 
 # SetDefaultTeam(id)
 
