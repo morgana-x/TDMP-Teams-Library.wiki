@@ -1,23 +1,23 @@
-#SetDefaultTeam(id)
+# SetDefaultTeam(id)
 
 
-#GetDefaultTeam() 
+# GetDefaultTeam() 
 
 
-#GetTeam(pl)
+# GetTeam(pl)
 
-#GetTeamTable(pl)
+# GetTeamTable(pl)
 
-#TeamValid(id)
+# TeamValid(id)
 
-#SyncTeams(pl)
+# SyncTeams(pl)
 
-#SetTeam(pl, id)
+# SetTeam(pl, id)
 
-#TeamDescription(id)
+# TeamDescription(id)
 
-#TeamName(id)
+# TeamName(id)
 
-#TeamColor(id)
+# TeamColor(id)
 
-#TeamGetPlayers(id)
+# TeamGetPlayers(id)
