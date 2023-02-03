@@ -1,5 +1,5 @@
 # createTeam(table)
-``Example:
+```Example:
 TEAM_SPECTATOR = createTeam({
     name = "Spectator",
     description = "You are dead!",
