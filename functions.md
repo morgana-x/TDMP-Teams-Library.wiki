@@ -1,3 +1,7 @@
+# Info
+Whenever you see "pl" short for player, that means it in most cases either accepts a steamid, or a player table
+Whenever you see "id" short for teamid, that means it takes a number that is the id of a team
+
 # createTeam(table)
 Example:
 TEAM_SPECTATOR = createTeam({
