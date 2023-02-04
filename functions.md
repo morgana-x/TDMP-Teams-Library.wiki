@@ -21,18 +21,30 @@ Example:
 
 # GetTeam(pl)
 Returns the id of the table
-# GetTeamTable(pl)
+
+# GetTeamTable(id)
+Returns table for the team id, returns a blank team if it doesn't exist
+
+# GetPlayerTeamTable(pl)
+returns the table of the team the player is in
 
 # TeamValid(id)
 
 # SyncTeams(pl)
+function used for syncing teams when a player joins
 
 # SetTeam(pl, id)
+Sets the player's team to the specified id, example
+SetTeam(pl, TEAM_SPECTATOR)
 
 # TeamDescription(id)
+Returns the description for that team
 
 # TeamName(id)
+Returns team name for the id
 
 # TeamColor(id)
+Returns team color for the id
 
 # TeamGetPlayers(id)
+Returns a table of players in that team
