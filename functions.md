@@ -29,6 +29,7 @@ Returns table for the team id, returns a blank team if it doesn't exist
 returns the table of the team the player is in
 
 # TeamValid(id)
+returns a bool to check if the team exists, used in most of these functions
 
 # SyncTeams(pl)
 function used for syncing teams when a player joins
