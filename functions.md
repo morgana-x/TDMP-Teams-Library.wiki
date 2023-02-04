@@ -20,7 +20,7 @@ Example:
 
 
 # GetTeam(pl)
-
+Returns the id of the table
 # GetTeamTable(pl)
 
 # TeamValid(id)
